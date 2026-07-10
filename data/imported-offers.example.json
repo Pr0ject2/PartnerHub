@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "example-affiliate-program",
+    "name": "Example Affiliate Program",
+    "category": "gambling",
+    "network": "Independent",
+    "tagline": "Короткое позиционирование партнёрской программы.",
+    "excerpt": "Краткое описание оффера или партнёрской программы для списка и карточек.",
+    "commission": "CPA до $500 / RevShare до 40%",
+    "geos": ["RU", "KZ", "BR"],
+    "trafficSources": ["SEO", "PPC", "Telegram"],
+    "paymentModels": ["CPA", "RevShare"],
+    "payoutFrequency": "Раз в неделю",
+    "minimumPayout": "$100",
+    "advantages": [
+      "Быстрые выплаты",
+      "Подробная статистика",
+      "Подходит для SEO и PPC"
+    ],
+    "suitableFor": [
+      "Контентные сайты",
+      "Арбитражные команды"
+    ],
+    "limitations": [
+      "Нужна модерация трафика"
+    ],
+    "trustScore": 8.4
+  }
+]
